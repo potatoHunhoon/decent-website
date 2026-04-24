@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1, maximum-scale=1, minimum-scale=1, user-scalable=no">
+    <meta name="format-detection" content="telephone=no">
+    <title>{PROJECT}</title>
+    <link type="text/css" rel="stylesheet" href="../@resource/css/decent.css">
+    <link type="text/css" rel="stylesheet" href="../@resource/css/decent_dev.css">
+    <script src="../@resource/js/lib/jquery-3.2.1.min.js"></script>
+    <!-- <script src="../@resource/js/project.js"></script> -->
+
+    <link type="text/css" rel="stylesheet" href="../@hanbom/resources/css/hanbomwsg_ex.css">
+    <style>
+        a:focus,
+        button:focus,
+        button:focus-visible {outline: 1px solid #000;}
+        .popup-body .btn-area {margin: 100px auto 0; text-align: center;}
+        .popup-body .pop-close {position: relative; top: auto; right: auto; width: auto; height: auto;}
+    </style>
+</head>
+
+<body>
+    <div id="wrap">
+        <button type="button" class="btn color1 medium open-pop" onclick="modalOpen('#popupId');"
+            aria-controls="popupId" aria-haspopup="true" id="ddsa">팝업열기 버튼</button>
+    </div><!-- // #wrap  -->
+
+    <div id="popupId" class="overlay" role="dialog" aria-modal="true" aria-labelledby="popupTitle">
+        <div class="popup">
+            <div class="popup-header">
+                <h2 id="popupTitle" class="h3">팝업제목</h2>
+                <button type="button" class="btn transparent pop-close" title="팝업 닫기" aria-label="닫기">
+                    <svg viewBox="0 0 32 32" class="ico svg-close">
+                        <path fill-rule="evenodd" clip-rule="evenodd"
+                            d="m16 17.414 8.485 8.485 1.415-1.414L17.414 16 25.9 7.515 24.485 6.1 16 14.586 7.515 6.1 6.1 7.515 14.586 16l-8.485 8.485L7.515 25.9 16 17.413z" />
+                    </svg>
+                </button>
+            </div>
+            <div class="popup-body">
+                <ul>
+                    <li>- 레이어가 열리면 레이어 외부 영역을 스크린리더가 읽지 않게 처리</li>
+                    <li>- 레이어가 열리면 focus 받을 수 있는 요소 중 첫번째 요소로 focus 이동</li>
+                    <li>- focus 받을 수 있는 첫번째 요소에서 Shift + Tab키 누르면 마지막 요소로 focus 이동</li>
+                    <li>- 배경(딤드) 클릭시 레이어 닫힘</li>
+                    <li>- Esc키 누르면 레이어 닫힘</li>
+                </ul>
+                <div class="btn-area">
+                    <button type="button" class="btn large dark pop-close">확인</button>
+                </div>
+            </div>
+        </div>
+    </div><!-- // #popup  -->
+
+    <script>
+        // project.js -> 수정 ( 접근성ver. )
+        function modalOpen(popId) {
+            $(popId).addClass("active");
+            $('body').addClass("modal-opened");
+
+            var popBtn = $('.btn').attr('aria-controls', popId);
+
+            if (popBtn.attr('aria-haspopup') === 'true') {
+                var btnPopOpen = popBtn;
+                var layerpop = $(btnPopOpen.attr("aria-controls"));
+                var popup = layerpop.children(".popup");
+                var btnPopClose = layerpop.find(".pop-close");
+                var focusAble = popup.find(
+                    "button, input:not([type='hidden']), select, iframe, textarea, [href], [tabindex]:not([tabindex='-1'])"
+                    );
+                var focusAbleFirst = focusAble && focusAble.first();
+                var focusAbleLast = focusAble && focusAble.last();
+                var layerpopOuter = $("#wrap");
+                var focusDisable;
+
+                function modalClose() {
+                    if (focusDisable === true) popup.attr("tabindex", "-1");
+                    $(popId).removeClass("active");
+                    $('body').removeClass("modal-opened");
+                    layerpopOuter.removeAttr("aria-hidden");
+                    btnPopOpen.focus();
+                    $(document).off("keydown");
+                }
+
+                $(this).blur();
+                layerpopOuter.attr("aria-hidden", "true");
+                focusAble.length ? focusAbleFirst.focus().on("keydown", function (event) {
+                    if (event.shiftKey && (event.keyCode || event.which) === 9) { // Shift + Tab키 
+                        event.preventDefault();
+                        focusAbleLast.focus();
+                    }
+                }) : popup.attr("tabindex", "0").focus().on("keydown", function (event) {
+                    focusDisable = true;
+                    if ((event.keyCode || event.which) === 9) event.preventDefault();
+                });
+
+                focusAbleLast.on("keydown", function (event) {
+                    if (!event.shiftKey && (event.keyCode || event.which) === 9) { // Tab키 
+                        event.preventDefault();
+                        focusAbleFirst.focus();
+                    }
+                });
+
+                btnPopClose.on("click", modalClose);
+
+                layerpop.on("click", function (event) {
+                    if (event.target === event.currentTarget) {
+                        modalClose();
+                    }
+                });
+
+                $(document).on("keydown", function (event) {
+                    var keyType = event.keyCode || event.which; // Esc키 : 레이어 닫기
+                    if (keyType === 27 && layerpop.hasClass("active")) {
+                        modalClose();
+                    }
+                });
+            }
+        }
+    </script>
+</body>
+
+</html>

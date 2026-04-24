@@ -1,0 +1,278 @@
+<!DOCTYPE HTML>
+<html lang="ko">
+	<head>
+		<meta charset="UTF-8">
+		<meta http-equiv="X-UA-Compatible" content="IE=edge">
+		<meta name="format-detection" content="telephone=no">
+		<meta name="apple-mobile-web-app-capable" content="yes">
+		<title>{PROJECT} WSG &copy;HANBOM</title>
+		<link rel="icon" href="http://pub.hanbom.com/@pub/@resource/images/favi.png" type="image/x-icon">
+		<meta name="viewport" content="width=device-width,initial-scale=1.0,minimum-scale=1.0,maximum-scale=1.0">
+		<meta name="robots" content="noindex">
+		<meta name="googlebot" content="noindex">
+		<link rel="stylesheet" type="text/css" href="resources/css/hanbomwsg.css">
+		<script src="http://pub.hanbom.com/@pub/@resource/libs/jquery/jquery-3.2.1.min.js"></script>
+		<script src="http://pub.hanbom.com/@pub/@resource/js/hanbomWsg2023.js"></script>
+	</head>
+	<body>
+		<div class="skip-nav"><a href="#content">본문 바로가기</a></div>
+		<div id="wrap">
+			<header id="header" data-include-path="_header_wsg.html"></header>
+
+			<aside id="aside" data-include-path="_nav_wsg.html"></aside>
+
+			<div id="container" class="container">
+				<h2 class="page-title">
+					<span class="project">{PROJECT}</span>
+					<span class="partner">PARTNER</span>
+				</h2>
+
+				<main id="content" class="content-primary progress">
+					<section class="section card">
+						<div class="pack-both">
+							<h3 class="section-title">진행률</h3>
+							<button type="button" class="btn js-toggle-switche active" onclick="toggleContent(this,'#progressSec')">
+								<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" class="svg normal">
+									<path class="fil1" d="M12 2a10 10 0 1 0 10 10A10.011 10.011 0 0 0 12 2zm0 18a8 8 0 1 1 8-8 8.009 8.009 0 0 1-8 8z"/>
+									<path class="fil1" d="M12 12.586 8.707 9.293l-1.414 1.414L12 15.414l4.707-4.707-1.414-1.414L12 12.586z"/>
+								</svg>
+							</button>
+						</div>
+
+						<div id="progressSec" class="js-toggle-target active">
+
+						</div>
+					</section>
+
+					<section class="section card">
+						<h3 class="section-title">공통</h3>
+
+						<div class="table-wrap">
+							<table class="data-table markup-list">
+								<thead>
+									<tr>
+										<th scope="col">No.</th>
+										<th scope="col">PAGE</th>
+										<th scope="col" class="path">PATH</th>
+										<th scope="col" class="pageid">PAGE ID</th>
+										<th scope="col" class="state">ST.</th>
+										<th scope="col" class="etc">기타</th>
+									</tr>
+								</thead>
+								<tbody>
+									<tr>
+										<th></th>
+										<td class="page">레이아웃</td>
+										<td class="path">html</td>
+										<td class="pageid">index</td>
+										<td class="state viewport">예정</td>
+											<!-- 진행상태
+													1. 대기(작업예정일 산출전)
+													2. 작업 예정일(mm/dd)
+													3. 진행
+											 진행률 계산
+													4. PC 완료 or ㅡMOB 완료 (진행율 50%)
+													5. 완료 (진행율 100%)
+													6. 검수완료 (진행율 100%)
+											 진행률 제외
+													7. 삭제
+													8. 제외
+													9. 보류
+											-->
+										<td class="etc">
+										</td>
+									</tr>
+								</tbody>
+							</table>
+						</div>
+					</section>
+
+					<section class="section card">
+						<h3 class="section-title">서비스</h3>
+
+						<div class="table-wrap">
+							<table class="data-table markup-list">
+								<thead>
+									<tr>
+										<th scope="col">No.</th>
+										<th scope="col">PAGE</th>
+										<th scope="col" class="path">PATH</th>
+										<th scope="col" class="pageid">PAGE ID</th>
+										<th scope="col" class="state">ST.</th>
+										<th scope="col">기타</th>
+									</tr>
+								</thead>
+								<tbody>
+									<tr>
+										<th></th>
+										<td class="page">HOME</td>
+										<td class="path">html</td>
+										<td class="pageid">sid01</td>
+										<td class="state">진행</td>
+										<!-- 진행상태
+												1. 대기(작업예정일 산출전)
+												2. 작업 예정일(mm/dd)
+												3. 진행
+										 진행률 계산
+												4. PC 완료 or ㅡMOB 완료 (진행율 50%)
+												5. 완료 (진행율 100%)
+												6. 검수완료 (진행율 100%)
+										 진행률 제외
+												7. 삭제
+												8. 제외
+												9. 보류
+									-->
+										<td class="etc">
+										</td>
+									</tr>
+									<tr>
+										<th></th>
+										<td class="page">THINGS</td>
+										<td class="path">html</td>
+										<td class="pageid">sid02</td>
+										<td class="state">PC 완료</td>
+										<td class="etc">
+											설명
+										</td>
+									</tr>
+									<tr>
+										<th></th>
+										<td class="page">PLACE</td>
+										<td class="path">html</td>
+										<td class="pageid">sid03</td>
+										<td class="state">MO 완료</td>
+										<td class="etc">
+										</td>
+									</tr>
+									<tr>
+										<th></th>
+										<td class="page">검색</td>
+										<td class="path">html</td>
+										<td class="pageid">sid04</td>
+										<td class="state">완료</td>
+										<td class="etc">
+										</td>
+									</tr>
+									<tr>
+										<th></th>
+										<td class="page">검색 결과</td>
+										<td class="path">html</td>
+										<td class="pageid">sid05</td>
+										<td class="state">검수완료</td>
+										<td class="etc">
+										</td>
+									</tr>
+									<tr>
+										<th></th>
+										<td class="page">THINGS > 상세</td>
+										<td class="path">html</td>
+										<td class="pageid">sid06</td>
+										<td class="state">삭제</td>
+										<td class="etc">
+											mm/dd 화면 삭제
+										</td>
+									</tr>
+									<tr>
+										<th></th>
+										<td class="page">PLACE > 상세</td>
+										<td class="path">html</td>
+										<td class="pageid">sid07</td>
+										<td class="state">제외</td>
+										<td class="etc">
+											mm/dd 화면 제외
+										</td>
+									</tr>
+									<tr>
+										<th></th>
+										<td class="page">페이보릿</td>
+										<td class="path">html</td>
+										<td class="pageid">sid08</td>
+										<td class="state">보류</td>
+										<td class="etc">
+										</td>
+									</tr>
+									<tr>
+										<th></th>
+										<td class="page">페이보릿 > 결과 없음</td>
+										<td class="path">html</td>
+										<td class="pageid">sid08_01</td>
+										<td class="state">완료</td>
+										<td class="etc">
+										</td>
+									</tr>
+								</tbody>
+							</table>
+						</div>
+					</section>
+
+					<section class="section card">
+						<h3 class="section-title">회원</h3>
+
+						<div class="table-wrap">
+							<table class="data-table markup-list">
+								<thead>
+									<tr>
+										<th scope="col">No.</th>
+										<th scope="col">PAGE</th>
+										<th scope="col" class="path">PATH</th>
+										<th scope="col" class="pageid">PAGE ID</th>
+										<th scope="col" class="state">ST.</th>
+										<th scope="col">기타</th>
+									</tr>
+								</thead>
+								<tbody>
+									<tr>
+										<th></th>
+										<td class="page">가입 > 약관동의</td>
+										<td class="path">html</td>
+										<td class="pageid">sid_A01</td>
+										<td class="state">대기</td>
+										<td class="etc">
+										</td>
+									</tr>
+									<tr>
+										<th></th>
+										<td class="page">가입 > 회원정보입력</td>
+										<td class="path">html</td>
+										<td class="pageid">sid_A02</td>
+										<td class="state">완료</td>
+										<td class="etc">
+										</td>
+									</tr>
+									<tr>
+										<th></th>
+										<td class="page">가입 > 반려견 정보 입력</td>
+										<td class="path">html</td>
+										<td class="pageid">sid_A03</td>
+										<td class="state">12/31</td>
+										<td class="etc">
+										</td>
+									</tr>
+								</tbody>
+							</table>
+						</div>
+					</section>
+				</main>
+			</div><!-- //#container -->
+
+			<footer id="footer" data-include-path="_footer_wsg.html"></footer>
+		</div><!-- // #wrap  -->
+
+		<script src="http://pub.hanbom.com/@pub/@resource/js/hanbomIn2023.js"></script>
+		<script>
+			var includeCallback = function(e){
+				if (e == '_header_wsg.html') {
+					headerFix();
+				}
+				if (e == '_nav_wsg.html') {
+					navCurrent(1);
+				}
+			};
+
+			//markup-list
+			$(".markup-list").each(function(e) {
+				progress(this,e);
+			});
+		</script>
+	</body>
+</html>

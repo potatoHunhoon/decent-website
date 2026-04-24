@@ -1,0 +1,731 @@
+<!DOCTYPE HTML>
+<html lang="ko">
+<head>
+	<meta charset="UTF-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="format-detection" content="telephone=no">
+	<meta name="apple-mobile-web-app-capable" content="yes">
+	<title>법무법인YK WSG &copy;HANBOM</title>
+	<link rel="icon" href="http://pub.hanbom.com/@pub/@resource/images/favi.png" type="image/x-icon"/>
+	<meta name="viewport" content="width=device-width,initial-scale=1.0,minimum-scale=1.0,maximum-scale=1.0">
+	<meta name="robots" content="noindex">
+	<meta name="googlebot" content="noindex">
+
+
+	<!-- jquery -->
+	<script src="http://pub.hanbom.com/@pub/@resource/libs/jquery/jquery-3.2.1.min.js"></script>
+	<!-- Code Box Copy -->
+	<link href="http://pub.hanbom.com/@pub/@resource/libs/prism/prism.min.css" rel="stylesheet">
+	<link href="http://pub.hanbom.com/@pub/@resource/libs/code-box-copy/css/code-box-copy.css" rel="stylesheet">
+	<script src="http://pub.hanbom.com/@pub/@resource/libs/prism/prism.min.js"></script>
+	<script src="http://pub.hanbom.com/@pub/@resource/libs/clipboard/clipboard.min.js"></script>
+	<script src="http://pub.hanbom.com/@pub/@resource/libs/code-box-copy/js/code-box-copy.js"></script>
+	<!-- hanbom pub team -->
+	<link href="http://pub.hanbom.com/@pub/@resource/libs/highlight/monokai-sublime.css" rel="stylesheet">
+
+	<!-- font -->
+	<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@100;400;700;900&display=swap" rel="stylesheet">
+	<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+
+	<!-- hanbom -->
+	<script src="http://pub.hanbom.com/@pub/@resource/js/hanbomWsg.js"></script>
+	<link rel="stylesheet" type="text/css" href="resources/css/hanbomwsg.css">
+
+	<!--[if lt IE 9]>
+		<script src="../resources/lib/html5shiv-master/src/html5shiv.js"></script>
+	<![endif]-->
+</head>
+
+<body>
+	<div id="wrap" class="no-frame"><!-- #wrap class="frame/frame dashboard/noframe/login/error" -->
+		<header id="header" class="header blind">
+			<h1><img src="http://hanbom.com/@resource/images/common/logo_02_m.png" class="logo" alt="{PROJECT}"><span>WSG</span></h1>
+		</header>
+		<!-- // #header  -->
+
+		<div id="container" class="container">
+			<div class="page-title-bar sticky">
+				<h2 class="page-title">법무법인YK <span>PARTNER</span></h2>
+			</div>
+
+			<div id="content" class="content-primary progress">
+				<div class="box-wrap">
+					<h3 class="box-title">진행률</h3>
+					<button type="button" class="btn js-toggle-switche active">
+						<span class="material-icons">expand_more</span>
+					</button>
+					<div class="js-toggle-target active">
+						<div class="progress-wrap">
+							<h4>공통</h4>
+							<div class="progress-bar">
+								<div class="progress-value"></div>
+							</div>
+						</div>
+						<div class="progress-wrap">
+							<h4>홈</h4>
+							<div class="progress-bar">
+								<div class="progress-value"></div>
+							</div>
+						</div>
+						<div class="progress-wrap">
+							<h4>검색</h4>
+							<div class="progress-bar">
+								<div class="progress-value"></div>
+							</div>
+						</div>
+						<div class="progress-wrap">
+							<h4>로그인</h4>
+							<div class="progress-bar">
+								<div class="progress-value"></div>
+							</div>
+						</div>
+						<div class="progress-wrap">
+							<h4>회원 마이페이지</h4>
+							<div class="progress-bar">
+								<div class="progress-value"></div>
+							</div>
+						</div>
+						<div class="progress-wrap">
+							<h4>YK 서비스</h4>
+							<div class="progress-bar">
+								<div class="progress-value"></div>
+							</div>
+						</div>
+						<div class="progress-wrap">
+							<h4>YK 소개</h4>
+							<div class="progress-bar">
+								<div class="progress-value"></div>
+							</div>
+						</div>
+						<div class="progress-wrap">
+							<h4>YK 이야기</h4>
+							<div class="progress-bar">
+								<div class="progress-value"></div>
+							</div>
+						</div>
+						<div class="progress-wrap">
+							<h4>고객센터</h4>
+							<div class="progress-bar">
+								<div class="progress-value"></div>
+							</div>
+						</div>
+					</div>
+				</div>
+				<div class="box-wrap mgt-1rem">
+					<h2 class="box-title">공통</h2>
+					<div class="table-wrap">
+						<table class="data-table markup-list">
+							<thead>
+								<tr>
+									<th scope="col">No.</th>
+									<th scope="col">PAGE</th>
+									<th scope="col" class="path">PATH</th>
+									<th scope="col" class="pageid">PAGE ID</th>
+									<th scope="col" class="state">ST.</th>
+									<th scope="col">기타</th>
+								</tr>
+							</thead>
+							<tbody>
+								<tr>
+									<td></td>
+									<td>공통 레이아웃</td>
+									<td class="path">html</td>
+									<td class="pageid">YK000_L01</td>
+									<td class="state">대기</td>
+									<!-- 진행상태
+												1. 대기(작업예정일 산출전)
+												2. 작업 예정일(mm/dd)
+												3. 진행
+										 진행률 계산
+												4. PC 완료 or ㅡMOB 완료 (진행율 50%)
+												5. 완료 (진행율 100%)
+												6. 검수완료 (진행율 100%)
+										 진행률 제외
+										 		7. 삭제
+										 		8. 제외
+										 		9. 보류
+									-->
+									<td></td>
+								</tr>
+								<tr>
+									<td></td>
+									<td>메뉴 레이어</td>
+									<td class="path">html</td>
+									<td class="pageid">YK000_L02</td>
+									<td class="state">대기</td>
+									<td></td>
+								</tr>
+								<tr>
+									<td></td>
+									<td>이용약관</td>
+									<td class="path">html</td>
+									<td class="pageid">YK000_L03</td>
+									<td class="state">대기</td>
+									<td></td>
+								</tr>
+								<tr>
+									<td></td>
+									<td>개인정보처리방침</td>
+									<td class="path">html</td>
+									<td class="pageid">YK000_L04</td>
+									<td class="state">대기</td>
+									<td></td>
+								</tr>
+								<tr>
+									<td></td>
+									<td>면책공고</td>
+									<td class="path">html</td>
+									<td class="pageid">YK000_L05</td>
+									<td class="state">대기</td>
+									<td></td>
+								</tr>
+								<tr>
+									<td></td>
+									<td>이메일무단수집거부</td>
+									<td class="path">html</td>
+									<td class="pageid">YK000_L06</td>
+									<td class="state">대기</td>
+									<td></td>
+								</tr>
+								<tr>
+									<td></td>
+									<td>검색레이어</td>
+									<td class="path">html</td>
+									<td class="pageid">YK001_L01</td>
+									<td class="state">대기</td>
+									<td></td>
+								</tr>
+							</tbody>
+						</table>
+					</div>
+				</div> <!-- // 공통 -->
+				<div class="box-wrap mgt-1rem">
+					<h3 class="box-title">홈</h3>
+					<div class="table-wrap">
+						<table class="data-table markup-list">
+							<thead>
+								<tr>
+									<th scope="col">No.</th>
+									<th scope="col">PAGE</th>
+									<th scope="col" class="path">PATH</th>
+									<th scope="col" class="pageid">PAGE ID</th>
+									<th scope="col" class="state">ST.</th>
+									<th scope="col">기타</th>
+								</tr>
+							</thead>
+							<tbody>
+								<tr>
+									<td></td>
+									<td>메인</td>
+									<td class="path">html</td>
+									<td class="pageid">YK000</td>
+									<td class="state">대기</td>
+									<td></td>
+								</tr>
+							</tbody>
+						</table>
+					</div>
+				</div> <!-- // 홈 -->
+				<div class="box-wrap mgt-1rem">
+					<h3 class="box-title">검색</h3>
+					<div class="table-wrap">
+						<table class="data-table markup-list">
+							<thead>
+								<tr>
+									<th scope="col">No.</th>
+									<th scope="col">PAGE</th>
+									<th scope="col" class="path">PATH</th>
+									<th scope="col" class="pageid">PAGE ID</th>
+									<th scope="col" class="state">ST.</th>
+									<th scope="col">기타</th>
+								</tr>
+							</thead>
+							<tbody>
+								<tr>
+									<td></td>
+									<td>검색 결과페이지 > 검색결과 있음</td>
+									<td class="path">html</td>
+									<td class="pageid">YK010</td>
+									<td class="state">대기</td>
+									<td></td>
+								</tr>
+								<tr>
+									<td></td>
+									<td>검색 결과페이지 > 검색결과 없음</td>
+									<td class="path">html</td>
+									<td class="pageid">YK011</td>
+									<td class="state">대기</td>
+									<td></td>
+								</tr>
+							</tbody>
+						</table>
+					</div>
+				</div> <!-- // 검색 -->
+				<div class="box-wrap mgt-1rem">
+					<h3 class="box-title">로그인</h3>
+					<div class="table-wrap">
+						<table class="data-table markup-list">
+							<thead>
+								<tr>
+									<th scope="col">No.</th>
+									<th scope="col">PAGE</th>
+									<th scope="col" class="path">PATH</th>
+									<th scope="col" class="pageid">PAGE ID</th>
+									<th scope="col" class="state">ST.</th>
+									<th scope="col">기타</th>
+								</tr>
+							</thead>
+							<tbody>
+								<tr>
+									<td></td>
+									<td>로그인/회원가입</td>
+									<td class="path">html</td>
+									<td class="pageid">YK020</td>
+									<td class="state">대기</td>
+									<td></td>
+								</tr>
+								<tr>
+									<td></td>
+									<td>로그인/회원가입 > 가입정보입력</td>
+									<td class="path">html</td>
+									<td class="pageid">YK021</td>
+									<td class="state">대기</td>
+									<td></td>
+								</tr>
+								<tr>
+									<td></td>
+									<td>로그인/회원가입 > 가입정보입력 > 가입완료</td>
+									<td class="path">html</td>
+									<td class="pageid">YK022</td>
+									<td class="state">대기</td>
+									<td></td>
+								</tr>
+								<tr>
+									<td></td>
+									<td>로그인/회원가입 > ID 찾기</td>
+									<td class="path">html</td>
+									<td class="pageid">YK023</td>
+									<td class="state">대기</td>
+									<td></td>
+								</tr>
+								<tr>
+									<td></td>
+									<td>로그인/회원가입 > PW 찾기</td>
+									<td class="path">html</td>
+									<td class="pageid">YK024</td>
+									<td class="state">대기</td>
+									<td></td>
+								</tr>
+							</tbody>
+						</table>
+					</div>
+				</div> <!-- 로그인 -->
+				<div class="box-wrap mgt-1rem">
+					<h3 class="box-title">회원 마이페이지</h3>
+					<div class="table-wrap">
+						<table class="data-table markup-list">
+							<thead>
+								<tr>
+									<th scope="col">No.</th>
+									<th scope="col">PAGE</th>
+									<th scope="col" class="path">PATH</th>
+									<th scope="col" class="pageid">PAGE ID</th>
+									<th scope="col" class="state">ST.</th>
+									<th scope="col">기타</th>
+								</tr>
+							</thead>
+							<tbody>
+								<tr>
+									<td></td>
+									<td>마이페이지</td>
+									<td class="path">html</td>
+									<td class="pageid">YK030</td>
+									<td class="state">대기</td>
+									<td></td>
+								</tr>
+								<tr>
+									<td></td>
+									<td>마이페이지 > 회원 정보수정</td>
+									<td class="path">html</td>
+									<td class="pageid">YK031</td>
+									<td class="state">대기</td>
+									<td></td>
+								</tr>
+								<tr>
+									<td></td>
+									<td>마이페이지 > 회원 정보수정 > 탈퇴 페이지</td>
+									<td class="path">html</td>
+									<td class="pageid">YK032</td>
+									<td class="state">대기</td>
+									<td></td>
+								</tr>
+							</tbody>
+						</table>
+					</div>
+				</div> <!-- // 회원 마이페이지 -->
+				<div class="box-wrap mgt-1rem">
+					<h3 class="box-title">YK 서비스</h3>
+					<div class="table-wrap">
+						<table class="data-table markup-list">
+							<thead>
+								<tr>
+									<th scope="col">No.</th>
+									<th scope="col">PAGE</th>
+									<th scope="col" class="path">PATH</th>
+									<th scope="col" class="pageid">PAGE ID</th>
+									<th scope="col" class="state">ST.</th>
+									<th scope="col">기타</th>
+								</tr>
+							</thead>
+							<tbody>
+								<!-- 변호인단 매칭 -->
+								<tr>
+									<td></td>
+									<td>변호인단 매칭 > 메인</td>
+									<td class="path">html</td>
+									<td class="pageid">YK040</td>
+									<td class="state">대기</td>
+									<td></td>
+								</tr>
+								<tr>
+									<td></td>
+									<td>변호인단 매칭 > 선택지</td>
+									<td class="path">html</td>
+									<td class="pageid">YK041</td>
+									<td class="state">대기</td>
+									<td></td>
+								</tr>
+								<tr>
+									<td></td>
+									<td>변호인단 매칭 > 선택지 > 결과</td>
+									<td class="path">html</td>
+									<td class="pageid">YK042</td>
+									<td class="state">대기</td>
+									<td></td>
+								</tr>
+								<tr>
+									<td></td>
+									<td>변호인단 매칭 > 변호사 스택 미리보기</td>
+									<td class="path">html</td>
+									<td class="pageid">YK042_L01</td>
+									<td class="state">대기</td>
+									<td></td>
+								</tr>
+								<!-- 나의 사건 현황 -->
+								<tr>
+									<td></td>
+									<td>나의 사건 현황 > 메인</td>
+									<td class="path">html</td>
+									<td class="pageid">YK050</td>
+									<td class="state">대기</td>
+									<td></td>
+								</tr>
+								<!-- 법률 지식인 -->
+								<tr>
+									<td></td>
+									<td>법률 지식인 > 메인</td>
+									<td class="path">html</td>
+									<td class="pageid">YK060</td>
+									<td class="state">대기</td>
+									<td></td>
+								</tr>
+								<tr>
+									<td></td>
+									<td>법률 지식인 > 게시글 상세</td>
+									<td class="path">html</td>
+									<td class="pageid">YK061</td>
+									<td class="state">대기</td>
+									<td></td>
+								</tr>
+								<tr>
+									<td></td>
+									<td>법률 지식인 > 질문 작성하기</td>
+									<td class="path">html</td>
+									<td class="pageid">YK062</td>
+									<td class="state">대기</td>
+									<td></td>
+								</tr>
+								<!-- 법률 서식 다운 -->
+								<tr>
+									<td></td>
+									<td>법률 서식 다운 > 메인</td>
+									<td class="path">html</td>
+									<td class="pageid">YK070</td>
+									<td class="state">대기</td>
+									<td></td>
+								</tr>
+								<tr>
+									<td></td>
+									<td>법률 서식 다운 > 게시글 상세</td>
+									<td class="path">html</td>
+									<td class="pageid">YK071</td>
+									<td class="state">대기</td>
+									<td></td>
+								</tr>
+								<!-- 업무 분야 -->
+								<tr>
+									<td></td>
+									<td>업무 분야 > 메인</td>
+									<td class="path">html</td>
+									<td class="pageid">YK080</td>
+									<td class="state">대기</td>
+									<td></td>
+								</tr>
+								<tr>
+									<td></td>
+									<td>업무 분야 > 분야 상세</td>
+									<td class="path">html</td>
+									<td class="pageid">YK081</td>
+									<td class="state">대기</td>
+									<td></td>
+								</tr>
+								<!-- YK 수사본부 -->
+								<tr>
+									<td></td>
+									<td>YK 수사본부 > 메인</td>
+									<td class="path">html</td>
+									<td class="pageid">YK090</td>
+									<td class="state">대기</td>
+									<td></td>
+								</tr>
+							</tbody>
+						</table>
+					</div>
+				</div> <!-- // YK 서비스 -->
+				<div class="box-wrap mgt-1rem">
+					<h3 class="box-title">YK 소개</h3>
+					<div class="table-wrap">
+						<table class="data-table markup-list">
+							<thead>
+								<tr>
+									<th scope="col">No.</th>
+									<th scope="col">PAGE</th>
+									<th scope="col" class="path">PATH</th>
+									<th scope="col" class="pageid">PAGE ID</th>
+									<th scope="col" class="state">ST.</th>
+									<th scope="col">기타</th>
+								</tr>
+							</thead>
+							<tbody>
+								<!-- 회사소개 -->
+								<tr>
+									<td></td>
+									<td>회사소개</td>
+									<td class="path">html</td>
+									<td class="pageid">YK100</td>
+									<td class="state">대기</td>
+									<td></td>
+								</tr>
+								<!-- 구성원 -->
+								<tr>
+									<td></td>
+									<td>구성원 > 리스트</td>
+									<td class="path">html</td>
+									<td class="pageid">YK110</td>
+									<td class="state">대기</td>
+									<td></td>
+								</tr>
+								<tr>
+									<td></td>
+									<td>구성원 > 상세</td>
+									<td class="path">html</td>
+									<td class="pageid">YK111</td>
+									<td class="state">대기</td>
+									<td></td>
+								</tr>
+								<!-- 인재채용 -->
+								<tr>
+									<td></td>
+									<td>인재채용</td>
+									<td class="path">html</td>
+									<td class="pageid">YK120</td>
+									<td class="state">대기</td>
+									<td></td>
+								</tr>
+								<tr>
+									<td></td>
+									<td>인재채용 > 게시글 상세</td>
+									<td class="path">html</td>
+									<td class="pageid">YK121</td>
+									<td class="state">대기</td>
+									<td></td>
+								</tr>
+								<!-- 오시는길 -->
+								<tr>
+									<td></td>
+									<td>오시는길</td>
+									<td class="path">html</td>
+									<td class="pageid">YK130</td>
+									<td class="state">대기</td>
+									<td></td>
+								</tr>
+							</tbody>
+						</table>
+					</div>
+				</div> <!-- // YK 소개 -->
+				<div class="box-wrap mgt-1rem">
+					<h3 class="box-title">YK 이야기</h3>
+					<div class="table-wrap">
+						<table class="data-table markup-list">
+							<thead>
+								<tr>
+									<th scope="col">No.</th>
+									<th scope="col">PAGE</th>
+									<th scope="col" class="path">PATH</th>
+									<th scope="col" class="pageid">PAGE ID</th>
+									<th scope="col" class="state">ST.</th>
+									<th scope="col">기타</th>
+								</tr>
+							</thead>
+							<tbody>
+								<!-- 승소일지 -->
+								<tr>
+									<td></td>
+									<td>승소일지 > 리스트</td>
+									<td class="path">html</td>
+									<td class="pageid">YK140</td>
+									<td class="state">대기</td>
+									<td></td>
+								</tr>
+								<tr>
+									<td></td>
+									<td>승소일지 > 상세</td>
+									<td class="path">html</td>
+									<td class="pageid">YK141</td>
+									<td class="state">대기</td>
+									<td></td>
+								</tr>
+								<!-- YK 뉴스 -->
+								<tr>
+									<td></td>
+									<td>YK 뉴스 > 리스트</td>
+									<td class="path">html</td>
+									<td class="pageid">YK150</td>
+									<td class="state">대기</td>
+									<td></td>
+								</tr>
+								<tr>
+									<td></td>
+									<td>YK 뉴스 > 상세</td>
+									<td class="path">html</td>
+									<td class="pageid">YK151</td>
+									<td class="state">대기</td>
+									<td></td>
+								</tr>
+								<!-- YK TV -->
+								<tr>
+									<td></td>
+									<td>YK TV > 리스트</td>
+									<td class="path">html</td>
+									<td class="pageid">YK160</td>
+									<td class="state">대기</td>
+									<td></td>
+								</tr>
+								<tr>
+									<td></td>
+									<td>YK TV > 상세</td>
+									<td class="path">html</td>
+									<td class="pageid">YK161</td>
+									<td class="state">대기</td>
+									<td></td>
+								</tr>
+								<!-- 언론 속 YK -->
+								<tr>
+									<td></td>
+									<td>언론 속 YK > 리스트</td>
+									<td class="path">html</td>
+									<td class="pageid">YK170</td>
+									<td class="state">대기</td>
+									<td></td>
+								</tr>
+								<tr>
+									<td></td>
+									<td>언론 속 YK > 상세</td>
+									<td class="path">html</td>
+									<td class="pageid">YK171</td>
+									<td class="state">대기</td>
+									<td></td>
+								</tr>
+								<!-- 의뢰인 후기 -->
+								<tr>
+									<td></td>
+									<td>의뢰인 후기 > 리스트</td>
+									<td class="path">html</td>
+									<td class="pageid">YK180</td>
+									<td class="state">대기</td>
+									<td></td>
+								</tr>
+								<tr>
+									<td></td>
+									<td>의뢰인 후기 > 상세</td>
+									<td class="path">html</td>
+									<td class="pageid">YK181</td>
+									<td class="state">대기</td>
+									<td></td>
+								</tr>
+							</tbody>
+						</table>
+					</div>
+				</div> <!-- // YK 이야기 -->
+				<div class="box-wrap mgt-1rem">
+					<h3 class="box-title">고객센터</h3>
+					<div class="table-wrap">
+						<table class="data-table markup-list">
+							<thead>
+								<tr>
+									<th scope="col">No.</th>
+									<th scope="col">PAGE</th>
+									<th scope="col" class="path">PATH</th>
+									<th scope="col" class="pageid">PAGE ID</th>
+									<th scope="col" class="state">ST.</th>
+									<th scope="col">기타</th>
+								</tr>
+							</thead>
+							<tbody>
+								<tr>
+									<td></td>
+									<td>상담센터</td>
+									<td class="path">html</td>
+									<td class="pageid">YK190</td>
+									<td class="state">대기</td>
+									<td></td>
+								</tr>
+								<tr>
+									<td></td>
+									<td>공지사항 > 리스트</td>
+									<td class="path">html</td>
+									<td class="pageid">YK200</td>
+									<td class="state">대기</td>
+									<td></td>
+								</tr>
+								<tr>
+									<td></td>
+									<td>공지사항 > 상세</td>
+									<td class="path">html</td>
+									<td class="pageid">YK200</td>
+									<td class="state">대기</td>
+									<td></td>
+								</tr>
+							</tbody>
+						</table>
+					</div>
+				</div> <!-- // 고객센터 -->
+			</div>
+			<!-- //#content -->
+
+			<footer id="footer">
+				<div class="footer-wrap">
+					<p class="copyright">&copy; <a href="http://hanbom.com" title="Gi" target="_blank">HANBOM</a></p>
+				</div>
+			</footer>
+		</div>
+		<!-- //#container -->
+	</div>
+	<!-- // #wrap  -->
+	<script>
+		jQuery(function(){
+
+		});
+	</script>
+</body>
+</html>

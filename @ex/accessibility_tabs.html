@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="viewport"
+		content="width=device-width, initial-scale=1, maximum-scale=1, minimum-scale=1, user-scalable=no">
+	<meta name="format-detection" content="telephone=no">
+	<title>{PROJECT}</title>
+	<link type="text/css" rel="stylesheet" href="../@resource/css/decent.css">
+	<link type="text/css" rel="stylesheet" href="../@resource/css/decent_dev.css">
+	<script src="../@resource/js/lib/jquery-3.2.1.min.js"></script>
+	<!-- <script src="../@resource/js/project.js"></script> -->
+
+	<link type="text/css" rel="stylesheet" href="../@hanbom/resources/css/hanbomwsg_ex.css">
+</head>
+
+<body>
+	<ul class="tabs" role="tablist">
+		<li role="presentation" class="current"><a href="#tabCon1" aria-controls="tabCon1" aria-selected="true">탭 1</a>
+		</li>
+		<li role="presentation"><a href="#tabCon2" aria-controls="tabCon2" aria-selected="false">탭 2</a></li>
+		<li role="presentation"><a href="#tabCon3" aria-controls="tabCon3" aria-selected="false">탭 3</a></li>
+	</ul>
+	<div id="tabCon1" class="tab-content active">
+		탭 1 컨텐츠
+	</div>
+	<div id="tabCon2" class="tab-content">
+		탭 2 컨텐츠
+	</div>
+	<div id="tabCon3" class="tab-content">
+		탭 3 컨텐츠
+	</div>
+
+	<script>
+		// project.js -> 수정 ( 접근성ver. )
+		tabLink();
+		function tabLink() {
+			$('.tabs > li a').each(function () {
+				$(this).click(function (e) {
+					var idx = $(this).parent('li').index();
+					$('.tabs > li.current').removeClass('current').find('a').attr('aria-selected', 'false');
+					$('.tabs > li').eq(idx).addClass('current').find('a').attr('aria-selected', 'true');
+					$('.tab-content.active').removeClass('active');
+					$('.tab-content').eq(idx).addClass('active');
+
+				});
+			});
+		}
+	</script>
+</body>
+
+</html>

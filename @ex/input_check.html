@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, minimum-scale=1, user-scalable=no">
+	<meta name="format-detection" content="telephone=no">
+	<title>{PROJECT}</title>
+	<link type="text/css" rel="stylesheet" href="../@resource/css/decent.css">
+	<link type="text/css" rel="stylesheet" href="../@resource/css/decent_dev.css">
+	<script src="../@resource/js/lib/jquery-3.2.1.min.js"></script>
+	<script src="../@resource/js/project.js"></script>
+
+	<link type="text/css" rel="stylesheet" href="../@hanbom/resources/css/hanbomwsg_ex.css">
+
+	<style type="text/css">
+		.pack-both {width: calc(100% - 2rem);padding: 1rem}
+	</style>
+</head>
+<body>
+
+	<div class="pack-both">
+		<label class="check-wrap">
+			<input type="checkbox" class="checkbox">
+			<span class="label">체크박스</span>
+		</label>
+
+		<label class="check-wrap">
+			<input type="checkbox" class="checkbox" checked>
+			<span class="label">체크박스:checked</span>
+		</label>
+
+		<p class="check-wrap">
+			<input type="checkbox" class="checkbox" id="checkbox01" disabled>
+			<label class="label" for="checkbox01">
+				체크박스:disabled
+			</label>
+		</p>
+
+		<p class="check-wrap">
+			<input type="checkbox" class="checkbox" id="checkbox02" disabled checked>
+			<label class="label" for="checkbox02">
+				체크박스:disabled:checked
+			</label>
+		</p>
+	</div>
+</body>
+</html>

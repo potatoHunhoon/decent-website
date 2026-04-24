@@ -1,0 +1,212 @@
+<!DOCTYPE HTML>
+<html lang="ko">
+	<head>
+		<meta charset="UTF-8">
+		<meta http-equiv="X-UA-Compatible" content="IE=edge">
+		<meta name="format-detection" content="telephone=no">
+		<meta name="apple-mobile-web-app-capable" content="yes">
+		<title>{PROJECT} WSG &copy;HANBOM</title>
+		<link rel="icon" href="http://pub.hanbom.com/@pub/@resource/images/favi.png" type="image/x-icon">
+		<meta name="viewport" content="width=device-width,initial-scale=1.0,minimum-scale=1.0,maximum-scale=1.0">
+		<meta name="robots" content="noindex">
+		<meta name="googlebot" content="noindex">
+		<link rel="stylesheet" type="text/css" href="resources/css/hanbomwsg.css">
+		<script src="http://pub.hanbom.com/@pub/@resource/libs/jquery/jquery-3.2.1.min.js"></script>
+		<script src="http://pub.hanbom.com/@pub/@resource/js/hanbomWsg2023.js"></script>
+
+
+
+		<!-- Cod Box Copy begin -->
+		<link href="http://pub.hanbom.com/@pub/@resource/libs/prism/prism-monokai.css" rel="stylesheet">
+		<link href="http://pub.hanbom.com/@pub/@resource/libs/code-box-copy/css/code-box-copy.css" rel="stylesheet">
+
+		<script src="http://pub.hanbom.com/@pub/@resource/libs/prism/prism.min.js"></script>
+		<script src="http://pub.hanbom.com/@pub/@resource/libs/clipboard/clipboard.min.js"></script>
+		<script src="http://pub.hanbom.com/@pub/@resource/libs/code-box-copy/js/code-box-copy.js"></script>
+		<!-- Cod Box Copy end -->
+	</head>
+	<body>
+		<div class="skip-nav"><a href="#content">본문 바로가기</a></div>
+		<div id="wrap">
+			<header id="header" data-include-path="_header_wsg.html"></header>
+
+			<aside id="aside" data-include-path="_nav_wsg.html"></aside>
+
+			<div id="container" class="container">
+				<h2 class="page-title">
+					FORM
+				</h2>
+
+				<main id="content" class="content-primary">
+					<section class="section card">
+						<h3 class="section-title">INPUT</h3>
+
+						<p>small/medium/large 세개 사이즈</p>
+						<p>input type="number"의 경우 maxLength 사용</p>
+
+						<iframe class="preview" src="../@ex/input_text.html" title="예시화면" style="height: 140px;"></iframe>
+
+						<div class="code-box-copy">
+							<button class="code-box-copy__btn" data-clipboard-target="#exInput1" title="Copy"></button>
+							<pre><code class="language-html" id="exInput1">&lt;input type="text" class="input-text small" placeholder="input.small"&gt;
+
+&lt;input type="text" class="input-text medium" placeholder="input.medium"&gt;
+
+&lt;input type="text" class="input-text large" placeholder="input.large"&gt;</code></pre>
+						</div><!-- //.code-box-copy -->
+
+						<div class="code-box-copy">
+							<button class="code-box-copy__btn" data-clipboard-target="#exInput2" title="Copy"></button>
+							<pre><code class="language-html" id="exInput2">&lt;input type="number" class="input-text small" placeholder="숫자 글자수 제한" maxlength="5" oninput="numberMaxLength(this)"&gt;</code></pre>
+						</div><!-- //.code-box-copy -->
+					</section>
+
+					<section class="section card">
+						<h3 class="section-title">SELECT</h3>
+						<iframe class="preview" src="../@ex/input_select.html" title="예시화면" style="height:140px;"></iframe>
+
+						<div class="code-box-copy">
+							<button class="code-box-copy__btn" data-clipboard-target="#exSelect1" title="Copy"></button>
+							<pre><code class="language-html" id="exSelect1">&lt;select class="select small is-empty"&gt;
+	&lt;option value="" disabled selected&gt;선택&lt;/option&gt;
+	&lt;option value="1"&gt;1&lt;/option&gt;
+	&lt;option value="2"&gt;2&lt;/option&gt;
+&lt;/select&gt;</code></pre>
+						</div><!-- //.code-box-copy -->
+					</section>
+
+					<section class="section card">
+						<h3 class="section-title">Checkbox </h3>
+						<iframe class="preview" src="../@ex/input_check.html" title="예시화면" style="height:120px;"></iframe>
+
+						<p>아이디 없이 사용 할 때</p>
+						<div class="code-box-copy">
+							<button class="code-box-copy__btn" data-clipboard-target="#exCheck1" title="Copy"></button>
+							<pre><code class="language-html" id="exCheck1">&lt;label class="check-wrap"&gt;
+	&lt;input type="checkbox" class="checkbox"&gt;
+	&lt;span class="label"&gt;체크박스&lt;/span&gt;
+&lt;/label&gt;
+
+&lt;label class="check-wrap"&gt;
+	&lt;input type="checkbox" class="checkbox" checked&gt;
+	&lt;span class="label"&gt;체크박스:checked&lt;/span&gt;
+&lt;/label&gt;</code></pre>
+						</div><!-- //.code-box-copy -->
+
+						<p>아이디 사용 시</p>
+						<div class="code-box-copy">
+							<button class="code-box-copy__btn" data-clipboard-target="#exCheck2" title="Copy"></button>
+							<pre><code class="language-html" id="exCheck2">&lt;p class="check-wrap"&gt;
+	&lt;input type="checkbox" class="checkbox" id="checkbox01" disabled&gt;
+	&lt;label class="label" for="checkbox01"&gt;
+		체크박스:disabled
+	&lt;/label&gt;
+&lt;/p&gt;
+
+&lt;p class="check-wrap"&gt;
+	&lt;input type="checkbox" class="checkbox" id="checkbox02" disabled checked&gt;
+	&lt;label class="label" for="checkbox02"&gt;
+		체크박스:disabled:checked
+	&lt;/label&gt;
+&lt;/p&gt;</code></pre>
+						</div><!-- //.code-box-copy -->
+					</section>
+
+					<section class="section card">
+						<h3 class="section-title">Radio </h3>
+						<iframe class="preview" src="../@ex/input_radio.html" title="예시화면" style="height:140px;"></iframe>
+
+						<div class="code-box-copy">
+							<button class="code-box-copy__btn" data-clipboard-target="#exRadio1" title="Copy"></button>
+							<pre><code class="language-html" id="exRadio1">&lt;label class="check-wrap"&gt;
+	&lt;input type="checkbox" class="radio"&gt;
+	&lt;span class="label"&gt;라디오&lt;/span&gt;
+&lt;/label&gt;
+
+&lt;label class="check-wrap"&gt;
+	&lt;input type="checkbox" class="radio" checked&gt;
+	&lt;span class="label"&gt;라디오:checked&lt;/span&gt;
+&lt;/label&gt;</code></pre>
+						</div><!-- //.code-box-copy -->
+
+						<div class="code-box-copy">
+							<button class="code-box-copy__btn" data-clipboard-target="#exRadio2" title="Copy"></button>
+							<pre><code class="language-html" id="exRadio2">&lt;p class="check-wrap"&gt;
+	&lt;input type="checkbox" class="radio" id="checkbox01" disabled&gt;
+	&lt;label class="label" for="checkbox01"&gt;
+		라디오:disabled
+	&lt;/label&gt;
+&lt;/p&gt;
+
+&lt;p class="check-wrap"&gt;
+	&lt;input type="checkbox" class="radio" id="checkbox02" disabled checked&gt;
+	&lt;label class="label" for="checkbox02"&gt;
+		라디오:disabled:checked
+	&lt;/label&gt;
+&lt;/p&gt;</code></pre>
+						</div><!-- //.code-box-copy -->
+					</section>
+
+					<section class="section card">
+						<h3 class="section-title">Textarea</h3>
+						<iframe class="preview" src="../@ex/input_textarea.html" title="예시화면" style="height:120px;"></iframe>
+
+						<div class="code-box-copy">
+							<button class="code-box-copy__btn" data-clipboard-target="#exTextarea1" title="Copy"></button>
+							<pre><code class="language-html" id="exTextarea1">&lt;textarea class="textarea"&gt;&lt;/textarea&gt;
+
+&lt;textarea class="textarea" disabled=""&gt;textarea disabled&lt;/textarea&gt;</code></pre>
+						</div><!-- //.code-box-copy -->
+					</section>
+
+					<section class="section card">
+						<h3 class="section-title">ON/OFF switch</h3>
+						<iframe class="preview" src="../@ex/input_onoff.html" title="예시화면" style="height:80px;"></iframe>
+
+						<div class="code-box-copy">
+							<button class="code-box-copy__btn" data-clipboard-target="#exSwitch1" title="Copy"></button>
+							<pre><code class="language-html" id="exSwitch1">&lt;label class="check-wrap onoff"&gt;
+	&lt;input type="checkbox" name="ON/OFF" checked&gt;
+	&lt;span&gt;&lt;/span&gt;
+&lt;/label&gt;</code></pre>
+						</div><!-- //.code-box-copy -->
+
+
+						<p>스위치 내 라벨이 있을 경우</p>
+						<div class="code-box-copy">
+							<button class="code-box-copy__btn" data-clipboard-target="#exSwitch2" title="Copy"></button>
+							<pre><code class="language-html" id="exSwitch2">&lt;label class="check-wrap onoff"&gt;
+	&lt;input type="checkbox" name="ON/OFF"&gt;
+	&lt;span data-on-text="ON" data-off-text="OFF"&gt;&lt;/span&gt;
+&lt;/label&gt;</code></pre>
+						</div><!-- //.code-box-copy -->
+					</section>
+				</main>
+			</div><!-- //#container -->
+
+			<footer id="footer" data-include-path="_footer_wsg.html"></footer>
+		</div><!-- // #wrap  -->
+
+
+
+		<script src="http://pub.hanbom.com/@pub/@resource/js/hanbomIn2023.js"></script>
+		<script>
+			var includeCallback = function(e){
+				if (e == '_header_wsg.html') {
+					headerFix();
+				}
+				if (e == '_nav_wsg.html') {
+					navCurrent(9);
+				}
+			};
+
+			//code-box-copy
+			$('.code-box-copy').codeBoxCopy({
+				tooltipText: 'Copied',
+				tooltipShowTime: 1000,
+				tooltipFadeInTime: 300,
+				tooltipFadeOutTime: 300
+			});
+		</script>
+	</body>
+</html>

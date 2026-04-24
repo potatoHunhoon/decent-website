@@ -1,0 +1,116 @@
+<!DOCTYPE HTML>
+<html lang="ko">
+	<head>
+		<meta charset="UTF-8">
+		<meta http-equiv="X-UA-Compatible" content="IE=edge">
+		<meta name="format-detection" content="telephone=no">
+		<meta name="apple-mobile-web-app-capable" content="yes">
+		<title>{PROJECT} WSG &copy;HANBOM</title>
+		<link rel="icon" href="http://pub.hanbom.com/@pub/@resource/images/favi.png" type="image/x-icon">
+		<meta name="viewport" content="width=device-width,initial-scale=1.0,minimum-scale=1.0,maximum-scale=1.0">
+		<meta name="robots" content="noindex">
+		<meta name="googlebot" content="noindex">
+		<link rel="stylesheet" type="text/css" href="resources/css/hanbomwsg.css">
+		<script src="http://pub.hanbom.com/@pub/@resource/libs/jquery/jquery-3.2.1.min.js"></script>
+		<script src="http://pub.hanbom.com/@pub/@resource/js/hanbomWsg2023.js"></script>
+
+
+
+		<!-- Cod Box Copy begin -->
+		<link href="http://pub.hanbom.com/@pub/@resource/libs/prism/prism-monokai.css" rel="stylesheet">
+		<link href="http://pub.hanbom.com/@pub/@resource/libs/code-box-copy/css/code-box-copy.css" rel="stylesheet">
+
+		<script src="http://pub.hanbom.com/@pub/@resource/libs/prism/prism.min.js"></script>
+		<script src="http://pub.hanbom.com/@pub/@resource/libs/clipboard/clipboard.min.js"></script>
+		<script src="http://pub.hanbom.com/@pub/@resource/libs/code-box-copy/js/code-box-copy.js"></script>
+		<!-- Cod Box Copy end -->
+	</head>
+	<body>
+		<div class="skip-nav"><a href="#content">본문 바로가기</a></div>
+		<div id="wrap">
+			<header id="header" data-include-path="_header_wsg.html"></header>
+
+			<aside id="aside" data-include-path="_nav_wsg.html"></aside>
+
+			<div id="container" class="container">
+				<h2 class="page-title">
+					TABLE
+				</h2>
+
+				<main id="content" class="content-primary">
+					<section class="section card">
+						<h3 class="section-title">TABLE</h3>
+						<iframe class="preview type" src="../@ex/table.html" title="예시화면" style="height: 300px;">
+							<p>예시화면이 표시되지 않을 경우 <a href="../@ex/table.html">페이지 이동</a>을 클릭해 주세요.</p>
+						</iframe>
+
+						<div class="code-box-copy">
+							<button class="code-box-copy__btn" data-clipboard-target="#exTable1" title="Copy"></button>
+							<pre><code class="language-html" id="exTable1">&lt;div class="table-wrap"&gt;
+	&lt;table class="data-table"&gt;
+		&lt;colgroup&gt;
+			&lt;col&gt;
+			&lt;col&gt;
+			&lt;col&gt;
+			&lt;col&gt;
+		&lt;/colgroup&gt;
+		&lt;thead&gt;
+			&lt;tr&gt;
+				&lt;th scope="col"&gt;NO&lt;/th&gt;
+				&lt;th scope="col"&gt;TH1&lt;/th&gt;
+				&lt;th scope="col"&gt;TH2&lt;/th&gt;
+				&lt;th scope="col"&gt;TH3&lt;/th&gt;
+			&lt;/tr&gt;
+		&lt;/thead&gt;
+		&lt;tbody&gt;
+			&lt;tr&gt;
+				&lt;th scope="row"&gt;1&lt;/th&gt;
+				&lt;td data-th="TH1 : "&gt;DATA&lt;/td&gt;
+				&lt;td data-th="TH2 : "&gt;DATA&lt;/td&gt;
+				&lt;td&gt;DATA&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+				&lt;th scope="row"&gt;2&lt;/th&gt;
+				&lt;td data-th="TH1 : "&gt;DATA&lt;/td&gt;
+				&lt;td data-th="TH2 : "&gt;DATA&lt;/td&gt;
+				&lt;td&gt;DATA&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+				&lt;th scope="row"&gt;3&lt;/th&gt;
+				&lt;td data-th="TH1 : "&gt;DATA&lt;/td&gt;
+				&lt;td data-th="TH2 : "&gt;DATA&lt;/td&gt;
+				&lt;td&gt;DATA&lt;/td&gt;
+			&lt;/tr&gt;
+		&lt;/tbody&gt;
+	&lt;/table&gt;
+&lt;/div&gt;</code></pre><!-- //.code-box-copy -->
+					</section>
+				</main>
+			</div><!-- //#container -->
+
+			<footer id="footer" data-include-path="_footer_wsg.html"></footer>
+		</div><!-- // #wrap  -->
+
+
+
+		<script src="http://pub.hanbom.com/@pub/@resource/js/hanbomIn2023.js"></script>
+		<script>
+			var includeCallback = function(e){
+				if (e == '_header_wsg.html') {
+					headerFix();
+				}
+				if (e == '_nav_wsg.html') {
+					navCurrent(11);
+				}
+			};
+
+			//code-box-copy
+			$('.code-box-copy').codeBoxCopy({
+				tooltipText: 'Copied',
+				tooltipShowTime: 1000,
+				tooltipFadeInTime: 300,
+				tooltipFadeOutTime: 300
+			});
+		</script>
+	</body>
+</html>

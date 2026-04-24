@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, minimum-scale=1, user-scalable=no">
+	<meta name="format-detection" content="telephone=no">
+	<title>{PROJECT}</title>
+	<link type="text/css" rel="stylesheet" href="../@resource/css/decent.css">
+	<link type="text/css" rel="stylesheet" href="../@resource/css/decent_dev.css">
+	<script src="../@resource/js/lib/jquery-3.2.1.min.js"></script>
+	<script src="../@resource/js/project.js"></script>
+
+	<link type="text/css" rel="stylesheet" href="../@hanbom/resources/css/hanbomwsg_ex.css">
+    <style>
+        .tooltip {position: relative; display: block; font-size: 16px; text-decoration: none;  cursor: help;  height: 20px; background-color: transparent; text-align: left;}
+        .tooltip[role="presentation"]:focus {outline: 1px solid #000; border-radius: 2px;}
+        .offscreen {display: none; position: absolute; top: 100%; left: 0; width: max-content; height: auto; padding: 0.7em; background: #fff; box-shadow: rgba(0, 0, 0, 0.2) 1px 2px 4px 0; cursor: text;}
+        .offscreen.open {display: block;}
+    </style>
+</head>
+
+<body>
+    <a href="javascript:void(0);" class="tooltip" aria-disabled="true" role="presentation">
+        <span aria-hidden="true" class="text">HTML</span>
+        <span role="tooltip" class="offscreen">hyper text markup language</span>
+    </a>
+
+    <script>
+        jQuery(function () {
+            // mouseover 이벤트
+            var handlerMouseOver = (evt) => {
+                if (evt.target !== evt.currentTarget) return;
+
+                var tooltipBox = evt.currentTarget.nextElementSibling;
+                var tooltipBoxId = tooltipBox.getAttribute('id');
+                var tooltipText = evt.target;
+
+                if (!tooltipBox.classList.contains("open")) {
+                    tooltipBox.hidden = false;
+                    tooltipBox.setAttribute("tabindex", "0");
+                    tooltipBox.classList.add("open");
+                    tooltipText.setAttribute("aria-describedby", tooltipBoxId);
+                }
+            };
+
+            // mouseout 이벤트
+            var handlerMouseOut = (evt) => {
+                if (evt.target !== evt.currentTarget) return;
+
+                var tooltipBox = evt.currentTarget.nextElementSibling;
+                var tooltipBoxId = tooltipBox.getAttribute('id');
+                var tooltipText = evt.target;
+
+                if (tooltipBox.classList.contains("open")) {
+                    tooltipBox.hidden = true;
+                    tooltipBox.setAttribute("tabindex", "-1");
+                    tooltipBox.classList.remove("open");
+                    tooltipText.removeAttribute("aria-describedby");
+                }
+            };
+
+            //keydown 이벤트(Enter 키)
+         
+
+            // tooltip event 등록
+            (function () {
+                var tooltipText = document.querySelectorAll(".tooltip[role='presentation'] .text");
+                var tooltipLink = document.querySelectorAll(".tooltip[role='presentation']");
+                if (!tooltipText.length) return;
+
+                for (let i = 0; i < tooltipText.length; i++) {
+                    tooltipText
+                    tooltipText[i].addEventListener("mouseover", handlerMouseOver);
+                    tooltipText[i].addEventListener("mouseout", handlerMouseOut);
+                }
+                for (let i = 0; i < tooltipLink.length; i++) {
+                    tooltipLink
+                   // tooltipLink[i].addEventListener("keydown", handlerKeydown);
+
+                   $('.tooltip').on('click keydown', function(e){
+                    if( (event.type == "keydown" && (event.keyCode === 13 || event.keyCode === 32)) || event.type == "click" ){
+                        event.preventDefault(); 
+                    //  if (evt.target !== evt.currentTarget) return;
+                        var tooltipBox = e.currentTarget.querySelector(".offscreen");
+                        var tooltipBoxId = tooltipBox.getAttribute('id');
+                        var tooltipText = e.currentTarget.querySelector(".text");
+
+                        if (!tooltipBox.classList.contains("open")) {
+                            tooltipBox.hidden = false;
+                            tooltipBox.setAttribute("tabindex", "0");
+                            tooltipBox.classList.add("open");
+                            tooltipText.setAttribute("aria-describedby", tooltipBoxId);
+                        } else {
+                            tooltipBox.hidden = true;
+                            tooltipBox.setAttribute("tabindex", "-1");
+                            tooltipBox.classList.remove("open");
+                            tooltipText.removeAttribute("aria-describedby");
+                        }
+                    }
+                   });
+
+                }
+            })();
+        });
+    </script>
+</body>
+
+</html>

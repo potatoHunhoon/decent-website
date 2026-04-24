@@ -1,0 +1,175 @@
+<!DOCTYPE HTML>
+<html lang="ko">
+	<head>
+		<meta charset="UTF-8">
+		<meta http-equiv="X-UA-Compatible" content="IE=edge">
+		<meta name="format-detection" content="telephone=no">
+		<meta name="apple-mobile-web-app-capable" content="yes">
+		<title>{PROJECT} WSG &copy;HANBOM</title>
+		<link rel="icon" href="http://pub.hanbom.com/@pub/@resource/images/favi.png" type="image/x-icon">
+		<meta name="viewport" content="width=device-width,initial-scale=1.0,minimum-scale=1.0,maximum-scale=1.0">
+		<meta name="robots" content="noindex">
+		<meta name="googlebot" content="noindex">
+		<link rel="stylesheet" type="text/css" href="resources/css/hanbomwsg.css">
+		<script src="http://pub.hanbom.com/@pub/@resource/libs/jquery/jquery-3.2.1.min.js"></script>
+		<script src="http://pub.hanbom.com/@pub/@resource/js/hanbomWsg2023.js"></script>
+
+
+
+		<!-- Cod Box Copy begin -->
+		<link href="http://pub.hanbom.com/@pub/@resource/libs/prism/prism-monokai.css" rel="stylesheet">
+		<link href="http://pub.hanbom.com/@pub/@resource/libs/code-box-copy/css/code-box-copy.css" rel="stylesheet">
+
+		<script src="http://pub.hanbom.com/@pub/@resource/libs/prism/prism.min.js"></script>
+		<script src="http://pub.hanbom.com/@pub/@resource/libs/clipboard/clipboard.min.js"></script>
+		<script src="http://pub.hanbom.com/@pub/@resource/libs/code-box-copy/js/code-box-copy.js"></script>
+		<!-- Cod Box Copy end -->
+	</head>
+	<body>
+		<div class="skip-nav"><a href="#content">본문 바로가기</a></div>
+		<div id="wrap">
+			<header id="header" data-include-path="_header_wsg.html"></header>
+
+			<aside id="aside" data-include-path="_nav_wsg.html"></aside>
+
+			<div id="container" class="container">
+				<h2 class="page-title">
+					HTML CODE GUIDE
+				</h2>
+
+				<main id="content" class="content-primary">
+					<section class="section card">
+						<div class="pack-both">
+							<h3 class="section-title">HTML Defult File</h3>
+							<button type="button" class="btn js-toggle-switche active" onclick="toggleContent(this,'#htmlDefult')">
+								<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" class="svg normal">
+									<path class="fil1" d="M12 2a10 10 0 1 0 10 10A10.011 10.011 0 0 0 12 2zm0 18a8 8 0 1 1 8-8 8.009 8.009 0 0 1-8 8z"/>
+									<path class="fil1" d="M12 12.586 8.707 9.293l-1.414 1.414L12 15.414l4.707-4.707-1.414-1.414L12 12.586z"/>
+								</svg>
+							</button>
+						</div>
+
+						<div id="htmlDefult" class="js-toggle-target">
+							<div class="code-box-copy">
+								<button class="code-box-copy__btn" data-clipboard-target="#exDefult" title="Copy"></button>
+								<pre><code class="language-html" id="exDefult">&lt;!DOCTYPE html&gt;
+&lt;html lang="ko"&gt;
+	&lt;head&gt;
+		&lt;meta charset="utf-8"&gt;
+		&lt;meta http-equiv="X-UA-Compatible" content="IE=edge"&gt;
+		&lt;meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, minimum-scale=1, user-scalable=no" /&gt;
+		&lt;meta name="format-detection" content="telephone=no"&gt;
+		&lt;title&gt;{PROJECT}&lt;/title&gt;
+		&lt;link type="text/css" rel="stylesheet" href="../@resource/css/decent.css"&gt;
+		&lt;link type="text/css" rel="stylesheet" href="../@resource/css/decent_dev.css"&gt;
+		&lt;script src="../@resource/js/lib/jquery-3.2.1.min.js"&gt;&lt;/script&gt;
+		&lt;script src="../@resource/js/project.js"&gt;&lt;/script&gt;
+	&lt;/head&gt;
+	&lt;body&gt;
+
+		&lt;div class="skip-nav"&gt;&lt;a href="#content"&gt;본문 바로가기&lt;/a&gt;&lt;/div&gt;
+
+		&lt;div id="wrap" class="wrap"&gt;
+			&lt;header id="header" class="header"&gt;
+				헤더
+			&lt;/header&gt;
+
+			&lt;div id="container" class="container"&gt;
+				&lt;main id="content"&gt;
+					내용
+				&lt;/main&gt;
+			&lt;/div&gt;&lt;!-- // #container --&gt;
+
+			&lt;footer id="footer" class="footer"&gt;
+				푸터
+			&lt;/footer&gt;
+		&lt;/div&gt;&lt;!-- // #wrap --&gt;
+
+		&lt;script&gt;
+
+		&lt;/script&gt;
+	&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+							</div><!-- //.code-box-copy -->
+						</div><!-- //#cssDefult.js-toggle-target -->
+					</section>
+
+					<section class="section card">
+						<h3 class="section-title">본문 콘텐츠</h3>
+
+						<p>본문의 기본구조는 #content 내에 마크업 한다.</p>
+					</section>
+
+					<section class="section card">
+						<h3 class="section-title">주석</h3>
+
+						<p>불필요한 내용을 삼가하고 예시와 같이 간략하게 표현한다.</p>
+
+						<p>구조 분리 확인을 위한 주석은 닫는 태그 뒤에 추가 한다.</p>
+						<div class="code-box-copy">
+							<button class="code-box-copy__btn" data-clipboard-target="#exRemark1" title="Copy"></button>
+							<pre><code class="language-html" id="exRemark1">&lt;div class="div-name"&gt;
+	여러줄로 분리된 콘텐츠는 구조 분리를 위해 닫는 태그 뒤에 주석을 추가한다.
+&lt;/div&gt;&lt;!-- // .div-name --&gt;</code></pre>
+						</div><!-- //.code-box-copy -->
+
+						<p>Semantic Elements 태그는 구조 분리 주석을 생략할 수 있다.</p>
+						<div class="code-box-copy">
+							<button class="code-box-copy__btn" data-clipboard-target="#exRemark2" title="Copy"></button>
+							<pre><code class="language-html" id="exRemark2">&lt;section class="section-name"&gt;
+	태그로 구조 분리가 가능한 콘텐츠는 닫는 주석 생략
+&lt;/section&gt;</code></pre>
+						</div><!-- //.code-box-copy -->
+
+						<p class="mgt-1rem">개발 주석의 경우 [D]주석을 사용한다.</p>
+						<div class="code-box-copy">
+							<button class="code-box-copy__btn" data-clipboard-target="#exRemark3" title="Copy"></button>
+							<pre><code class="language-html" id="exRemark3">&lt;!-- [D] 필수입력 완료시 disabled 삭제 --&gt;</code></pre>
+						</div><!-- //.code-box-copy -->
+
+						<p class="mgt-1rem">배포이후 수정된 항목에 대해서 날짜를 추가한 주석을 사용한다.</p>
+						<div class="code-box-copy">
+							<button class="code-box-copy__btn" data-clipboard-target="#exRemark4" title="Copy"></button>
+							<pre><code class="language-html" id="exRemark4">&lt;!-- 2021.02.16 수정 & 하단 스크립트 수정 : 검색 팝업 포커스 이동 --&gt;</code></pre>
+						</div><!-- //.code-box-copy -->
+					</section>
+
+					<section class="section card">
+						<h3 class="section-title">코드의 가독성</h3>
+						<p>빈줄은 의미있는 객체를 구분하기 위한 그룹 간 사용하되 빈줄은 1줄을 초과하지 않는다.</p>
+						<p>들여쓰기는 1탭(사이즈4)을 사용하고, 부모/자식 요소간 사용한다.</p>
+					</section>
+
+					<section class="section card">
+						<h3 class="section-title">특수문자</h3>
+						<p><a href="https://www.w3schools.com/html/html_entities.asp" target="_blank">HTML Entity</a>를 참조한다.</p>
+					</section>
+				</main>
+			</div><!-- //#container -->
+
+			<footer id="footer" data-include-path="_footer_wsg.html"></footer>
+		</div><!-- // #wrap  -->
+
+
+
+		<script src="http://pub.hanbom.com/@pub/@resource/js/hanbomIn2023.js"></script>
+		<script>
+			var includeCallback = function(e){
+				if (e == '_header_wsg.html') {
+					headerFix();
+				}
+				if (e == '_nav_wsg.html') {
+					navCurrent(3);
+				}
+			};
+
+			//code-box-copy
+			$('.code-box-copy').codeBoxCopy({
+				tooltipText: 'Copied',
+				tooltipShowTime: 1000,
+				tooltipFadeInTime: 300,
+				tooltipFadeOutTime: 300
+			});
+		</script>
+	</body>
+</html>

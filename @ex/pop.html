@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, minimum-scale=1, user-scalable=no">
+	<meta name="format-detection" content="telephone=no">
+	<title>{PROJECT}</title>
+	<link type="text/css" rel="stylesheet" href="../@resource/css/decent.css">
+	<link type="text/css" rel="stylesheet" href="../@resource/css/decent_dev.css">
+	<script src="../@resource/js/lib/jquery-3.2.1.min.js"></script>
+	<script src="../@resource/js/project.js"></script>
+
+	<link type="text/css" rel="stylesheet" href="../@hanbom/resources/css/hanbomwsg_ex.css">
+</head>
+<body>
+	<div id="wrap">
+		<button type="button" class="btn color1 medium" onclick="modalOpen('#popupMin');">팝업열기 버튼</button>
+
+		<br> <br>
+
+		<button type="button" class="btn color1 medium" onclick="modalOpen('#popupMax');">사이즈 정의된 팝업열기 버튼</button>
+
+	</div><!-- // #wrap  -->
+
+	<div id="popupMin" class="overlay">
+		<div class="popup">
+			<div class="popup-header">
+				<h2 class="h3">팝업제목</h2>
+				<button type="button" class="btn transparent pop-close" onclick="modalClose('#popupMin');" title="팝업 닫기">
+					<svg viewBox="0 0 32 32" class="ico svg-close">
+						<path fill-rule="evenodd" clip-rule="evenodd" d="m16 17.414 8.485 8.485 1.415-1.414L17.414 16 25.9 7.515 24.485 6.1 16 14.586 7.515 6.1 6.1 7.515 14.586 16l-8.485 8.485L7.515 25.9 16 17.413z" />
+					</svg>
+				</button>
+			</div>
+			<div class="popup-body write-form">
+				팝업내용<br>
+			</div>
+		</div>
+	</div><!-- // #popupMin  -->
+
+	<div id="popupMax" class="overlay">
+		<div class="popup">
+			<div class="popup-header">
+				<h2 class="h3">팝업제목</h2>
+				<button type="button" class="btn transparent pop-close" onclick="modalClose('#popupMax');" title="팝업 닫기">
+					<svg viewBox="0 0 32 32" class="ico svg-close">
+						<path fill-rule="evenodd" clip-rule="evenodd" d="m16 17.414 8.485 8.485 1.415-1.414L17.414 16 25.9 7.515 24.485 6.1 16 14.586 7.515 6.1 6.1 7.515 14.586 16l-8.485 8.485L7.515 25.9 16 17.413z" />
+					</svg>
+				</button>
+			</div>
+			<div class="popup-body write-form">
+				팝업내용1<br>
+				팝업내용2<br>
+				팝업내용3<br>
+				팝업내용4<br>
+				팝업내용5<br>
+				팝업내용6<br>
+				팝업내용7<br>
+				팝업내용8<br>
+				팝업내용9<br>
+				팝업내용10<br>
+				팝업내용11<br>
+				팝업내용12<br>
+				팝업내용13<br>
+				팝업내용14<br>
+				팝업내용15<br>
+				팝업내용16<br>
+				팝업내용17<br>
+				팝업내용18<br>
+				팝업내용19<br>
+				팝업내용20<br>
+			</div>
+		</div>
+	</div><!-- // #popupMax  -->
+
+	<script>
+		jQuery(function(){
+
+		});
+	</script>
+</body>
+</html>
